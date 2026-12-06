@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dose2x.github.io/zephyr-dynamics/sitemap.xml
