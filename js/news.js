@@ -30,13 +30,12 @@
       });
       if (!items.length) return;
 
-      items.forEach(function (i, n) {
+      items.forEach(function (i) {
         var li = el('li', 'news__item');
         var a = el('a', 'news__link');
         a.href = i.link;
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
-        a.appendChild(el('span', 'news__pos', 'P' + (n + 1)));
         a.appendChild(el('span', 'news__headline', i.title));
         var meta = el('span', 'news__meta');
         meta.appendChild(el('span', 'news__src', i.source || ''));
