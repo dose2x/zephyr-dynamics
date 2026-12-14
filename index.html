@@ -292,6 +292,16 @@
   </div>
 </section>
 
+<!-- ============ AI NEWS (filled by js/news.js from data/ai-news.json; hidden until there are headlines) ============ -->
+<section class="news" id="news" aria-labelledby="news-title" hidden>
+  <div class="news__head">
+    <p class="news__eyebrow">Live timing <span class="news__updated"></span></p>
+    <h2 class="news__title" id="news-title">AI news</h2>
+  </div>
+  <ol class="news__list"></ol>
+  <p class="news__credit">Headlines from TechCrunch and The Verge. Each one links to the full story on their site.</p>
+</section>
+
 <!-- ============ WHAT YOU WON'T GET ============ -->
 <section class="nots">
   <h2 class="nots__title">What you won’t get</h2>
@@ -462,5 +472,6 @@
 <script src="js/main.js"></script>
 <script src="js/demos.js"></script>
 <script src="js/title.js"></script>
+<script src="js/news.js"></script>
 </body>
 </html>

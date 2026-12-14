@@ -299,6 +299,26 @@ html { scrollbar-color: var(--steel) var(--ice-2); accent-color: var(--steel); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { max-width: 56ch; padding: 0 4px 22px; font-size: 1rem; line-height: 1.55; }
 
+/* ---------- AI news (timing-screen list) ---------- */
+.news { padding: clamp(40px, 6vw, 84px) var(--pad); border-bottom: 1px solid var(--navy); }
+.news[hidden] { display: none; }
+.news__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin-bottom: clamp(20px, 3vw, 36px); }
+.news__eyebrow { order: 2; margin: 0; font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--steel); }
+.news__eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--signal); vertical-align: 1px; }
+.news__updated:not(:empty) { margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line); color: var(--navy); }
+.news__title { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(1.75rem, 6vw, 4.5rem); line-height: 1.02; text-transform: uppercase; }
+.news__list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--pad); border-bottom: 1px solid var(--navy); }
+.news__item { border-top: 1px solid var(--navy); }
+.news__link { display: grid; grid-template-columns: 3.2em 1fr; gap: 4px 12px; padding: 16px 4px; text-decoration: none; transition: background-color .2s; }
+.news__link:hover, .news__link:focus-visible { background: var(--ice-2); }
+.news__link:hover .news__headline { text-decoration: underline; text-decoration-color: var(--signal); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.news__pos { grid-row: span 2; font-family: var(--mono); font-size: 0.875rem; color: var(--steel); padding-top: 2px; }
+.news__headline { font-size: 1rem; line-height: 1.4; font-weight: 500; }
+.news__meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--steel); }
+.news__meta time { color: var(--navy); }
+.news__credit { margin-top: 14px; font-size: 0.875rem; color: var(--steel); }
+@media (max-width: 700px) { .news__list { grid-template-columns: 1fr; } }
+
 /* ---------- responsive ---------- */
 @media (max-width: 900px) { .top__mail { display: none; } }
 @media (max-width: 1000px) {
