@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-16T11:47:38.175Z",
+  "updated": "2026-12-16T21:09:59.014Z",
   "items": [
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
-      "date": "2026-12-16T03:42:00.000Z"
+      "date": "2026-12-16T20:48:54.000Z"
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
-      "date": "2026-12-15T23:48:41.000Z"
+      "date": "2026-12-16T20:40:00.000Z"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "TechCrunch",
-      "date": "2026-12-15T23:35:00.000Z"
+      "date": "2026-12-16T20:38:07.000Z"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T19:13:34.000Z"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "source": "The Verge",
-      "date": "2026-12-15T21:45:14.000Z"
+      "date": "2026-12-16T18:30:00.000Z"
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
-      "date": "2026-12-15T21:34:10.000Z"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "source": "The Verge",
-      "date": "2026-12-15T21:09:49.000Z"
+      "date": "2026-12-16T18:20:59.000Z"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
       "source": "TechCrunch",
-      "date": "2026-12-15T20:49:47.000Z"
+      "date": "2026-12-16T18:00:00.000Z"
     },
     {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "source": "The Verge",
-      "date": "2026-12-15T19:00:00.000Z"
+      "date": "2026-12-16T16:33:19.000Z"
     }
   ]
 }
