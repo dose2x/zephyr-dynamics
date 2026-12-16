@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15T23:19:41.247Z",
+  "updated": "2026-12-16T11:47:38.175Z",
   "items": [
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T03:42:00.000Z"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "date": "2026-12-15T23:48:41.000Z"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-15T23:35:00.000Z"
+    },
     {
       "title": "Gemini’s computer use is now free on Mac",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -26,28 +44,10 @@
       "date": "2026-12-15T20:49:47.000Z"
     },
     {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch",
-      "date": "2026-12-15T20:28:45.000Z"
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch",
-      "date": "2026-12-15T19:48:51.000Z"
-    },
-    {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "source": "The Verge",
       "date": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "source": "The Verge",
-      "date": "2026-12-15T18:46:25.000Z"
     }
   ]
 }
