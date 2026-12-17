@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-17T09:59:07.467Z",
+  "updated": "2026-12-17T17:57:04.346Z",
   "items": [
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T17:42:57.000Z"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T15:21:16.000Z"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "date": "2026-12-17T15:00:00.000Z"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T14:30:22.000Z"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "date": "2026-12-17T13:30:00.000Z"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -8,46 +44,10 @@
       "date": "2026-12-17T04:53:24.000Z"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T01:09:22.000Z"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T00:21:58.000Z"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T22:01:11.000Z"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T20:48:54.000Z"
-    },
-    {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "source": "The Verge",
       "date": "2026-12-16T18:30:00.000Z"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge",
-      "date": "2026-12-16T18:20:59.000Z"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge",
-      "date": "2026-12-16T16:33:19.000Z"
     }
   ]
 }
