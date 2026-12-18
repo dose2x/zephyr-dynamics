@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-17T22:12:02.047Z",
+  "updated": "2026-12-18T05:31:27.185Z",
   "items": [
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "date": "2026-12-18T02:01:55.000Z"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T01:32:25.000Z"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T22:16:36.000Z"
+    },
     {
       "title": "Congress found a guy they’re madder at than Jensen Huang",
       "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
@@ -20,34 +44,10 @@
       "date": "2026-12-17T20:52:29.000Z"
     },
     {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T19:55:41.000Z"
-    },
-    {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T19:30:32.000Z"
-    },
-    {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "source": "The Verge",
       "date": "2026-12-17T18:53:08.000Z"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T18:29:37.000Z"
-    },
-    {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
-      "date": "2026-12-17T18:12:25.000Z"
     }
   ]
 }
