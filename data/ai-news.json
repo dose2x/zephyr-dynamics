@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18T12:55:25.900Z",
+  "updated": "2026-12-18T19:49:13.467Z",
   "items": [
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "date": "2026-12-18T13:00:03.000Z"
+    },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -36,18 +48,6 @@
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch",
       "date": "2026-12-17T20:58:38.000Z"
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T20:52:29.000Z"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
-      "date": "2026-12-17T18:53:08.000Z"
     }
   ]
 }
