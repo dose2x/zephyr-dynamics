@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-19T00:37:14.651Z",
+  "updated": "2026-12-19T17:10:19.575Z",
   "items": [
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "date": "2026-12-19T15:00:00.000Z"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "date": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T13:00:00.000Z"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -30,24 +48,6 @@
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch",
       "date": "2026-12-18T20:48:26.000Z"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge",
-      "date": "2026-12-18T13:00:03.000Z"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "date": "2026-12-18T02:01:55.000Z"
     }
   ]
 }
