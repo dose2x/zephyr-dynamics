@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-21T00:28:00.917Z",
+  "updated": "2026-12-21T10:46:01.352Z",
   "items": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "date": "2026-12-21T02:03:04.000Z"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T01:00:00.000Z"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -32,22 +44,10 @@
       "date": "2026-12-20T11:59:15.000Z"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T20:43:28.000Z"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
       "date": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "date": "2026-12-19T14:00:00.000Z"
     }
   ]
 }
