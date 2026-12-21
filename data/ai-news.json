@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20T19:22:39.129Z",
+  "updated": "2026-12-21T00:28:00.917Z",
   "items": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:48:42.000Z"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:05:06.000Z"
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -26,12 +38,6 @@
       "date": "2026-12-19T20:43:28.000Z"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T20:05:57.000Z"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
@@ -42,12 +48,6 @@
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "source": "The Verge",
       "date": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "date": "2026-12-19T13:00:00.000Z"
     }
   ]
 }
