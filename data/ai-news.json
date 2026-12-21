@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-21T10:46:01.352Z",
+  "updated": "2026-12-21T21:07:57.319Z",
   "items": [
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T20:14:47.000Z"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T19:30:00.000Z"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge",
-      "date": "2026-12-21T02:03:04.000Z"
+      "date": "2026-12-21T19:00:00.000Z"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "source": "TechCrunch",
-      "date": "2026-12-21T01:00:00.000Z"
+      "date": "2026-12-21T18:13:37.000Z"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "source": "TechCrunch",
-      "date": "2026-12-20T21:48:42.000Z"
+      "date": "2026-12-21T18:05:35.000Z"
     },
     {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "source": "TechCrunch",
-      "date": "2026-12-20T21:05:06.000Z"
+      "date": "2026-12-21T17:42:29.000Z"
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch",
-      "date": "2026-12-20T17:26:34.000Z"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch",
-      "date": "2026-12-20T16:10:00.000Z"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "source": "The Verge",
-      "date": "2026-12-20T11:59:15.000Z"
+      "date": "2026-12-21T15:00:00.000Z"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "source": "The Verge",
-      "date": "2026-12-19T15:00:00.000Z"
+      "date": "2026-12-21T14:00:00.000Z"
     }
   ]
 }
