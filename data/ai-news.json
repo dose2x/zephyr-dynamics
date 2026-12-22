@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T21:07:57.319Z",
+  "updated": "2026-12-22T02:42:34.081Z",
   "items": [
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "date": "2026-12-21T23:05:26.000Z"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T21:55:48.000Z"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T21:35:40.000Z"
+    },
     {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -26,28 +44,10 @@
       "date": "2026-12-21T18:13:37.000Z"
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T18:05:35.000Z"
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T17:42:29.000Z"
-    },
-    {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "source": "The Verge",
       "date": "2026-12-21T15:00:00.000Z"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge",
-      "date": "2026-12-21T14:00:00.000Z"
     }
   ]
 }
