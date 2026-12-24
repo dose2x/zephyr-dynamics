@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-23T19:04:39.255Z",
+  "updated": "2026-12-24T01:32:06.247Z",
   "items": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T22:19:38.000Z"
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -42,12 +48,6 @@
       "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "source": "The Verge",
       "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "date": "2026-12-22T21:13:30.000Z"
     }
   ]
 }
