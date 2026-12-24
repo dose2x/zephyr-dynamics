@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:32:06.247Z",
+  "updated": "2026-12-24T10:33:48.788Z",
   "items": [
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -12,6 +12,12 @@
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "date": "2026-12-23T18:51:10.000Z"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T18:12:10.000Z"
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -42,12 +48,6 @@
       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "source": "The Verge",
       "date": "2026-12-23T12:30:00.000Z"
-    },
-    {
-      "title": "No human in the loop",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge",
-      "date": "2026-12-23T12:00:00.000Z"
     }
   ]
 }
