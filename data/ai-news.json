@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-24T10:33:48.788Z",
+  "updated": "2026-12-24T18:51:28.319Z",
   "items": [
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "date": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T16:01:28.000Z"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "date": "2026-12-24T13:08:03.000Z"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "date": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "date": "2026-12-24T10:50:37.000Z"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -12,42 +48,6 @@
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "date": "2026-12-23T18:51:10.000Z"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "date": "2026-12-23T18:12:10.000Z"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "date": "2026-12-23T16:43:29.000Z"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "date": "2026-12-23T16:07:21.000Z"
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge",
-      "date": "2026-12-23T15:13:22.000Z"
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source": "The Verge",
-      "date": "2026-12-23T14:03:21.000Z"
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge",
-      "date": "2026-12-23T12:30:00.000Z"
     }
   ]
 }
