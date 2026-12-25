@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-25T01:24:44.172Z",
+  "updated": "2026-12-25T18:46:00.624Z",
   "items": [
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -42,12 +48,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "source": "The Verge",
       "date": "2026-12-24T10:50:37.000Z"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "date": "2026-12-23T22:19:38.000Z"
     }
   ]
 }
