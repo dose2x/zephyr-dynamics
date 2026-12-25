@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-24T18:51:28.319Z",
+  "updated": "2026-12-25T01:24:44.172Z",
   "items": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T22:32:42.000Z"
+    },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -42,12 +48,6 @@
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch",
       "date": "2026-12-23T22:19:38.000Z"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "date": "2026-12-23T18:51:10.000Z"
     }
   ]
 }
