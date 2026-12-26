@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26T01:16:14.304Z",
+  "updated": "2026-12-26T21:57:55.127Z",
   "items": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "date": "2026-12-26T21:30:32.000Z"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "date": "2026-12-26T18:25:12.000Z"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -32,22 +44,10 @@
       "date": "2026-12-24T16:01:28.000Z"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T15:00:00.000Z"
-    },
-    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "source": "The Verge",
       "date": "2026-12-24T13:08:03.000Z"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "date": "2026-12-24T12:00:00.000Z"
     }
   ]
 }
