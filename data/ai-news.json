@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26T21:57:55.127Z",
+  "updated": "2026-12-27T19:51:14.184Z",
   "items": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T19:32:22.000Z"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T17:00:00.000Z"
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -26,22 +38,10 @@
       "date": "2026-12-25T12:00:00.000Z"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T22:32:42.000Z"
-    },
-    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge",
       "date": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T16:01:28.000Z"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
