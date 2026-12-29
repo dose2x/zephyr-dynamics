@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T17:21:25.564Z",
+  "updated": "2026-12-29T23:44:43.518Z",
   "items": [
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "date": "2026-12-29T22:44:41.000Z"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T20:15:00.000Z"
+    },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -30,24 +48,6 @@
       "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "source": "The Verge",
       "date": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "date": "2026-12-29T11:11:29.000Z"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "date": "2026-12-28T22:30:28.000Z"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "date": "2026-12-28T21:27:00.000Z"
     }
   ]
 }
