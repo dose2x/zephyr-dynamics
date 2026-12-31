@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-30T17:05:17.986Z",
+  "updated": "2026-12-31T17:17:10.484Z",
   "items": [
+    {
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "date": "2026-12-31T12:00:00.000Z"
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -42,12 +48,6 @@
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch",
       "date": "2026-12-29T23:23:56.000Z"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "date": "2026-12-29T22:44:41.000Z"
     }
   ]
 }
