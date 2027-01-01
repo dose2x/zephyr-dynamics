@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-31T23:40:51.673Z",
+  "updated": "2027-01-01T17:31:22.165Z",
   "items": [
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "date": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "date": "2027-01-01T13:00:00.000Z"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -36,18 +48,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "source": "The Verge",
       "date": "2026-12-30T13:00:00.000Z"
-    },
-    {
-      "title": "The year AI hacked it all",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge",
-      "date": "2026-12-30T12:00:00.000Z"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "date": "2026-12-30T11:00:48.000Z"
     }
   ]
 }
