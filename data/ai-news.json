@@ -1,6 +1,18 @@
 {
-  "updated": "2027-01-01T17:31:22.165Z",
+  "updated": "2027-01-01T23:47:44.824Z",
   "items": [
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "date": "2027-01-01T21:08:31.000Z"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T18:00:00.000Z"
+    },
     {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -36,18 +48,6 @@
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch",
       "date": "2026-12-30T15:27:00.000Z"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "date": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "date": "2026-12-30T13:00:00.000Z"
     }
   ]
 }
